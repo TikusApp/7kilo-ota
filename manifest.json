@@ -1,10 +1,10 @@
 {
-  "build": 112,
-  "version": "1.30.19",
+  "build": 115,
+  "version": "1.30.22",
   "mandatory": false,
-  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v112/7kilo-bundle-112.zip",
-  "checksum": "85792287fefa724a0ae0ab5185aaa3d1c8517d978e02249b80aca69b05d66cb6",
-  "notes": "Updated aircraft cockpit windows.\n\nAdjusted traffic spacing to reduce overlapping vehicles.\n\nGame-over messages and story-ending choices now follow your selected language.",
+  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v115/7kilo-bundle-115.zip",
+  "checksum": "5522b4e0a745e6d864c9badd7f1d599b516e1b84aeb0241c3ff34a6174dfb06c",
+  "notes": "More stable graphics on Android: if the game's display stops working, the game restarts it with lighter graphics settings so you can keep playing.",
   "format": 2,
   "files": [
     {
@@ -105,9 +105,9 @@
     },
     {
       "file_name": "assets/effects-ota.js",
-      "file_hash": "e2292f1210739456f78cbdaaf0fcee8fe46c4f38326dcaed9439d9feb627937c",
-      "size": 210632,
-      "download_url": "https://7kilogame.com/ota/files/e2292f1210739456f78cbdaaf0fcee8fe46c4f38326dcaed9439d9feb627937c"
+      "file_hash": "090e515f9d7a46685d92dc7b20ccea1ea0bae126bdbe971e595f4d6625913029",
+      "size": 210678,
+      "download_url": "https://7kilogame.com/ota/files/090e515f9d7a46685d92dc7b20ccea1ea0bae126bdbe971e595f4d6625913029"
     },
     {
       "file_name": "assets/engine-ota.js",
@@ -141,15 +141,15 @@
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "40d8e54baeaf9e5cf6fcd29872cb6a0f414e0f8925bec6c9d2e28e1d8e5b75d5",
+      "file_hash": "dd8c4e83fd3103852314a317adf8427982c380345ba32a577ad68eed5cbaa463",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/40d8e54baeaf9e5cf6fcd29872cb6a0f414e0f8925bec6c9d2e28e1d8e5b75d5"
+      "download_url": "https://7kilogame.com/ota/files/dd8c4e83fd3103852314a317adf8427982c380345ba32a577ad68eed5cbaa463"
     },
     {
       "file_name": "assets/index-ota.js",
-      "file_hash": "69843317d0e3a0515bed97b50c06ba72734df620d92861255a60ee1aa7a5e8ae",
-      "size": 244236,
-      "download_url": "https://7kilogame.com/ota/files/69843317d0e3a0515bed97b50c06ba72734df620d92861255a60ee1aa7a5e8ae"
+      "file_hash": "d6e69a2bac782ef1d0579295631d5b9f70a1de15672f5a9b251c432bf8a86d33",
+      "size": 244511,
+      "download_url": "https://7kilogame.com/ota/files/d6e69a2bac782ef1d0579295631d5b9f70a1de15672f5a9b251c432bf8a86d33"
     },
     {
       "file_name": "assets/interiors-ota.js",
@@ -333,9 +333,9 @@
     },
     {
       "file_name": "assets/vehicles-ota.js",
-      "file_hash": "16bb178dec29d45a0b22f4f51b595f307985a8875958d4f5e4c34d2e36658dc8",
-      "size": 195850,
-      "download_url": "https://7kilogame.com/ota/files/16bb178dec29d45a0b22f4f51b595f307985a8875958d4f5e4c34d2e36658dc8"
+      "file_hash": "4942e0fbb8ec12fe4f49c172b60b1856e6ea5a5c225928d15c879d9e389a8fca",
+      "size": 198414,
+      "download_url": "https://7kilogame.com/ota/files/4942e0fbb8ec12fe4f49c172b60b1856e6ea5a5c225928d15c879d9e389a8fca"
     },
     {
       "file_name": "assets/vendor-firebase-ota.js",
