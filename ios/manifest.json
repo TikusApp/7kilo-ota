@@ -1,9 +1,9 @@
 {
-  "build": 110,
-  "version": "1.30.17",
+  "build": 112,
+  "version": "1.30.19",
   "mandatory": false,
+  "notes": "Updated aircraft cockpit windows.\n\nAdjusted traffic spacing to reduce overlapping vehicles.\n\nGame-over messages and story-ending choices now follow your selected language.",
   "format": 2,
-  "notes": "# 7 Kilo 1.30.17\n\n7 Kilo needs an internet connection, even when you play solo. If play pauses because the connection drops, reconnect to Wi-Fi or mobile data. The game checks again automatically, or you can tap **Retry**. If the pause menu appears, choose **Resume**.\n\nYou can choose how many people walk the streets. In **Settings → Graphics & battery → Street walkers**, choose **Few**, **Reduced** or **Standard**. The crowd changes gradually as you move.\n\nThe minimap has been refreshed to match the city.\n\nOn phones that run the game at lower graphics quality, the lighting for planes flying overhead is now prepared while the game loads, instead of the first time a plane appears. This removes one cause of a brief stutter early in play. You may still see an occasional stutter.\n\nOn older or lower-memory iPhones, scenery rendering is adjusted to reduce memory use.",
   "files": [
     {
       "file_name": "ads/tikus-poster.jpg",
@@ -49,15 +49,15 @@
     },
     {
       "file_name": "assets/characters-ota.js",
-      "file_hash": "fe802794d63c6a1c55b2889a57a312ea521292c4cb57733af9e0539fdde08104",
-      "size": 178202,
-      "download_url": "https://7kilogame.com/ota/files/fe802794d63c6a1c55b2889a57a312ea521292c4cb57733af9e0539fdde08104"
+      "file_hash": "18c69be899efa4f218957ccbf0d60cea629311246de2ad05fc104154c7621470",
+      "size": 181727,
+      "download_url": "https://7kilogame.com/ota/files/18c69be899efa4f218957ccbf0d60cea629311246de2ad05fc104154c7621470"
     },
     {
       "file_name": "assets/cinema-ota.js",
-      "file_hash": "27187ebac60189bca9a95ef7bac4d5b808af80fe2d91bb575353c4caf3c65809",
-      "size": 366997,
-      "download_url": "https://7kilogame.com/ota/files/27187ebac60189bca9a95ef7bac4d5b808af80fe2d91bb575353c4caf3c65809"
+      "file_hash": "6e66538116224b8895aa5c9829a4deba2aeea2f5e2782bd08477cc55a85d6252",
+      "size": 366914,
+      "download_url": "https://7kilogame.com/ota/files/6e66538116224b8895aa5c9829a4deba2aeea2f5e2782bd08477cc55a85d6252"
     },
     {
       "file_name": "assets/city-ota.js",
@@ -103,9 +103,9 @@
     },
     {
       "file_name": "assets/effects-ota.js",
-      "file_hash": "9c08210155d7379178cf9c7431b43422435b2c3e09fff56e7962e6b41a504efc",
-      "size": 208969,
-      "download_url": "https://7kilogame.com/ota/files/9c08210155d7379178cf9c7431b43422435b2c3e09fff56e7962e6b41a504efc"
+      "file_hash": "e2292f1210739456f78cbdaaf0fcee8fe46c4f38326dcaed9439d9feb627937c",
+      "size": 210632,
+      "download_url": "https://7kilogame.com/ota/files/e2292f1210739456f78cbdaaf0fcee8fe46c4f38326dcaed9439d9feb627937c"
     },
     {
       "file_name": "assets/engine-ota.js",
@@ -139,9 +139,9 @@
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "ce4a8e44898907d8d5fc6b92d5f9e8478ac2eecc5dcb667baea9aa5b30bb06be",
+      "file_hash": "40d8e54baeaf9e5cf6fcd29872cb6a0f414e0f8925bec6c9d2e28e1d8e5b75d5",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/ce4a8e44898907d8d5fc6b92d5f9e8478ac2eecc5dcb667baea9aa5b30bb06be"
+      "download_url": "https://7kilogame.com/ota/files/40d8e54baeaf9e5cf6fcd29872cb6a0f414e0f8925bec6c9d2e28e1d8e5b75d5"
     },
     {
       "file_name": "assets/index-ota.js",
@@ -187,9 +187,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "14fc73556d34e24c146d7d043cb82ba264bd250d8d3f1b8a8bceadeea0b04644",
-      "size": 352656,
-      "download_url": "https://7kilogame.com/ota/files/14fc73556d34e24c146d7d043cb82ba264bd250d8d3f1b8a8bceadeea0b04644"
+      "file_hash": "e02ab6e74998d2634ab4641e07be9cbb310484d8deee21977c570faa85fdb378",
+      "size": 352661,
+      "download_url": "https://7kilogame.com/ota/files/e02ab6e74998d2634ab4641e07be9cbb310484d8deee21977c570faa85fdb378"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -204,10 +204,10 @@
       "download_url": "https://7kilogame.com/ota/files/e5290a604316bf02ea025744f9bffdd80729afbc42879a8008c28f63795c8a7b"
     },
     {
-      "file_name": "assets/minimap-city-DsjduITK.png",
-      "file_hash": "e21d044a634953e7d5222b5b160e89ddc9b1b0ad8c0a9e71c93973f298ab0ccc",
-      "size": 186518,
-      "download_url": "https://7kilogame.com/ota/files/e21d044a634953e7d5222b5b160e89ddc9b1b0ad8c0a9e71c93973f298ab0ccc"
+      "file_name": "assets/minimap-city-DvWx7_WQ.png",
+      "file_hash": "03c1413fc34b98f01f8286e2c5543e860b0dc4d0a8b4dfc5ddb932b94b175c1d",
+      "size": 186663,
+      "download_url": "https://7kilogame.com/ota/files/03c1413fc34b98f01f8286e2c5543e860b0dc4d0a8b4dfc5ddb932b94b175c1d"
     },
     {
       "file_name": "assets/missions-ota.js",
@@ -295,15 +295,15 @@
     },
     {
       "file_name": "assets/strings-am-ota.js",
-      "file_hash": "ee936090b2aeb180a9d857b582639606135ad5bef4d5ac6e315aec2f4c2cfe37",
-      "size": 125834,
-      "download_url": "https://7kilogame.com/ota/files/ee936090b2aeb180a9d857b582639606135ad5bef4d5ac6e315aec2f4c2cfe37"
+      "file_hash": "602b45d1b50ff70c78d203d0f961b4ec0b9e583f6394cf77b1cb5e0e0c2d8511",
+      "size": 125863,
+      "download_url": "https://7kilogame.com/ota/files/602b45d1b50ff70c78d203d0f961b4ec0b9e583f6394cf77b1cb5e0e0c2d8511"
     },
     {
       "file_name": "assets/strings-en-ota.js",
-      "file_hash": "cfcfc80c6f26a32793c88da3a1243cea9eab687fa435157013ebb3917e10b293",
-      "size": 84990,
-      "download_url": "https://7kilogame.com/ota/files/cfcfc80c6f26a32793c88da3a1243cea9eab687fa435157013ebb3917e10b293"
+      "file_hash": "304a795662022aee9b0d1bf379e7baaa6e6d1896ee25bb7cd8fc50c70ad0a652",
+      "size": 85011,
+      "download_url": "https://7kilogame.com/ota/files/304a795662022aee9b0d1bf379e7baaa6e6d1896ee25bb7cd8fc50c70ad0a652"
     },
     {
       "file_name": "assets/tables-ota.js",
