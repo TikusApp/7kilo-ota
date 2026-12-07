@@ -1,10 +1,10 @@
 {
-  "build": 120,
-  "version": "1.30.27",
+  "build": 121,
+  "version": "1.30.28",
   "mandatory": false,
-  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v120/7kilo-bundle-120.zip",
-  "checksum": "16a09fa9e8ccd63253d17499222102dadac4326a5aed6b4d75f383b73ca7b89b",
-  "notes": "Text now shows only in your chosen language, including missions and the intro. Roads display more reliably on some phones.",
+  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v121/7kilo-bundle-121.zip",
+  "checksum": "ee5eefff2ebb413d6ad85c6bedd5c2ab6b24a11cb90ce23632a2335cec3da973",
+  "notes": "Car tuning messages, opening credits and news headlines now show in your chosen language. Ride tips show touch controls on phones. Slayer only includes players who joined.",
   "format": 2,
   "files": [
     {
@@ -27,9 +27,9 @@
     },
     {
       "file_name": "assets/audio-ota.js",
-      "file_hash": "a77a16b5d601873a18eedcede4ae1a011eca5123fe8fa5815aa41994ceae5963",
-      "size": 120659,
-      "download_url": "https://7kilogame.com/ota/files/a77a16b5d601873a18eedcede4ae1a011eca5123fe8fa5815aa41994ceae5963"
+      "file_hash": "a35d7ab6ebe6f4ce7ab25628a084a0f8b7637d2fd8449328ce872b20acab3117",
+      "size": 120743,
+      "download_url": "https://7kilogame.com/ota/files/a35d7ab6ebe6f4ce7ab25628a084a0f8b7637d2fd8449328ce872b20acab3117"
     },
     {
       "file_name": "assets/cbe-ota.js",
@@ -57,9 +57,9 @@
     },
     {
       "file_name": "assets/cinema-ota.js",
-      "file_hash": "a9dd1ddaac996462d486640312103125a6e0187dbac0d8e574833a789e35ceda",
-      "size": 366887,
-      "download_url": "https://7kilogame.com/ota/files/a9dd1ddaac996462d486640312103125a6e0187dbac0d8e574833a789e35ceda"
+      "file_hash": "23bb2eaf1de90c52e9841b2d8502814a8c0cc221debd00f42e927dffd7557a65",
+      "size": 357884,
+      "download_url": "https://7kilogame.com/ota/files/23bb2eaf1de90c52e9841b2d8502814a8c0cc221debd00f42e927dffd7557a65"
     },
     {
       "file_name": "assets/city-ota.js",
@@ -111,9 +111,9 @@
     },
     {
       "file_name": "assets/engine-ota.js",
-      "file_hash": "f7b4876dd60a43447a80abd393218892a5c53e99a1d085a1bb3c012935ed3296",
-      "size": 176551,
-      "download_url": "https://7kilogame.com/ota/files/f7b4876dd60a43447a80abd393218892a5c53e99a1d085a1bb3c012935ed3296"
+      "file_hash": "842eff5495e40486f4ae2bac474bad724ba6f4e416a81b6a650891d834a30b33",
+      "size": 176749,
+      "download_url": "https://7kilogame.com/ota/files/842eff5495e40486f4ae2bac474bad724ba6f4e416a81b6a650891d834a30b33"
     },
     {
       "file_name": "assets/firebase-ota.js",
@@ -135,27 +135,27 @@
     },
     {
       "file_name": "assets/hud-ota.js",
-      "file_hash": "f4f7bc6240f9d4f9e188a39c0a3e8139abd3215b19576ff60df5bff7eb0714b2",
-      "size": 225031,
-      "download_url": "https://7kilogame.com/ota/files/f4f7bc6240f9d4f9e188a39c0a3e8139abd3215b19576ff60df5bff7eb0714b2"
+      "file_hash": "228b05e56d1c9db34d3d5c9516c4b25d45a68fecb8b6430bed9d7277148f1d0f",
+      "size": 225143,
+      "download_url": "https://7kilogame.com/ota/files/228b05e56d1c9db34d3d5c9516c4b25d45a68fecb8b6430bed9d7277148f1d0f"
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "bd73486c16c20a98a0321d508b3729cbcfaa2924c46f46188ea081162f08c281",
+      "file_hash": "a7083e41181ba36ec6a061f7e59583100360e534984c494fbf9d153d573305d7",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/bd73486c16c20a98a0321d508b3729cbcfaa2924c46f46188ea081162f08c281"
+      "download_url": "https://7kilogame.com/ota/files/a7083e41181ba36ec6a061f7e59583100360e534984c494fbf9d153d573305d7"
     },
     {
       "file_name": "assets/index-ota.js",
-      "file_hash": "af47a21acbc5db6930a8c590fac1d23b4ceb420f9d71d0b7bf47122cda91f43c",
-      "size": 247634,
-      "download_url": "https://7kilogame.com/ota/files/af47a21acbc5db6930a8c590fac1d23b4ceb420f9d71d0b7bf47122cda91f43c"
+      "file_hash": "a3d5296c61d3769ae4ead35de81591ded80852685707e0507d3486222ef45983",
+      "size": 247944,
+      "download_url": "https://7kilogame.com/ota/files/a3d5296c61d3769ae4ead35de81591ded80852685707e0507d3486222ef45983"
     },
     {
       "file_name": "assets/interiors-ota.js",
-      "file_hash": "24bd66af55090bd389ed48307ead931a3b3f84a728c000a66b44c4998253c997",
-      "size": 92236,
-      "download_url": "https://7kilogame.com/ota/files/24bd66af55090bd389ed48307ead931a3b3f84a728c000a66b44c4998253c997"
+      "file_hash": "4f03bc68acc0fb37bb95dd761175ae45cf0014f2fbb83c3f5bb78b7f3f97a9c4",
+      "size": 92259,
+      "download_url": "https://7kilogame.com/ota/files/4f03bc68acc0fb37bb95dd761175ae45cf0014f2fbb83c3f5bb78b7f3f97a9c4"
     },
     {
       "file_name": "assets/ktxpilot-palm_a-uastc-D5F0lPLb.ktx2",
@@ -189,9 +189,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "247b090aba5809a58bb4727ebed563c52890a7907ca78e9b45809c6ff47df3d0",
-      "size": 355124,
-      "download_url": "https://7kilogame.com/ota/files/247b090aba5809a58bb4727ebed563c52890a7907ca78e9b45809c6ff47df3d0"
+      "file_hash": "77a90eabf5b0cf55f7fd9f498bb476f716a75a85a00c4d40c18f4c071ef43e40",
+      "size": 355404,
+      "download_url": "https://7kilogame.com/ota/files/77a90eabf5b0cf55f7fd9f498bb476f716a75a85a00c4d40c18f4c071ef43e40"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -206,10 +206,10 @@
       "download_url": "https://7kilogame.com/ota/files/e5290a604316bf02ea025744f9bffdd80729afbc42879a8008c28f63795c8a7b"
     },
     {
-      "file_name": "assets/minimap-city-Buazymz1.png",
-      "file_hash": "a8f520a7d4ebe435276c8399711d42c3d7f2bcb4b28669740518478018849a7b",
-      "size": 186838,
-      "download_url": "https://7kilogame.com/ota/files/a8f520a7d4ebe435276c8399711d42c3d7f2bcb4b28669740518478018849a7b"
+      "file_name": "assets/minimap-city-D2BtAqVJ.png",
+      "file_hash": "c10a440360f1315f6001ee12d61b9edf8a444ae589402b559ebb88406520c423",
+      "size": 186578,
+      "download_url": "https://7kilogame.com/ota/files/c10a440360f1315f6001ee12d61b9edf8a444ae589402b559ebb88406520c423"
     },
     {
       "file_name": "assets/missions-ota.js",
@@ -225,9 +225,9 @@
     },
     {
       "file_name": "assets/multiplayer-ota.js",
-      "file_hash": "39775f47c83940d5ae0118852a966ca7ac290e18d0fa57a76234d3907bdf40e8",
-      "size": 152287,
-      "download_url": "https://7kilogame.com/ota/files/39775f47c83940d5ae0118852a966ca7ac290e18d0fa57a76234d3907bdf40e8"
+      "file_hash": "3d70d19a6e9cd34558250d20658915e815641de0e2be9b481153ae878868b26c",
+      "size": 152420,
+      "download_url": "https://7kilogame.com/ota/files/3d70d19a6e9cd34558250d20658915e815641de0e2be9b481153ae878868b26c"
     },
     {
       "file_name": "assets/om-ota.js",
@@ -297,15 +297,15 @@
     },
     {
       "file_name": "assets/strings-am-ota.js",
-      "file_hash": "2c80ca2b62d7cb0952373249aaf7ce5f75cad7917f06f93a80014298dd109400",
-      "size": 128130,
-      "download_url": "https://7kilogame.com/ota/files/2c80ca2b62d7cb0952373249aaf7ce5f75cad7917f06f93a80014298dd109400"
+      "file_hash": "72529cecd29d774e2047d440324e341abfe2c92711ee01b4b9c4f99929a10f0a",
+      "size": 139415,
+      "download_url": "https://7kilogame.com/ota/files/72529cecd29d774e2047d440324e341abfe2c92711ee01b4b9c4f99929a10f0a"
     },
     {
       "file_name": "assets/strings-en-ota.js",
-      "file_hash": "ba582d034c1b19a88f5200ce02e9ee8dbae05e4a393ddac2893319c77329bfbc",
-      "size": 86707,
-      "download_url": "https://7kilogame.com/ota/files/ba582d034c1b19a88f5200ce02e9ee8dbae05e4a393ddac2893319c77329bfbc"
+      "file_hash": "7b6538bf5ed4c25983e09bc37ad312d3ddefccff4b9160029b03405e492daa63",
+      "size": 93447,
+      "download_url": "https://7kilogame.com/ota/files/7b6538bf5ed4c25983e09bc37ad312d3ddefccff4b9160029b03405e492daa63"
     },
     {
       "file_name": "assets/tables-ota.js",
