@@ -1,10 +1,10 @@
 {
-  "build": 115,
-  "version": "1.30.22",
+  "build": 116,
+  "version": "1.30.23",
   "mandatory": false,
-  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v115/7kilo-bundle-115.zip",
-  "checksum": "5522b4e0a745e6d864c9badd7f1d599b516e1b84aeb0241c3ff34a6174dfb06c",
-  "notes": "More stable graphics on Android: if the game's display stops working, the game restarts it with lighter graphics settings so you can keep playing.",
+  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v116/7kilo-bundle-116.zip",
+  "checksum": "3519fca2a233637bbcfd1efdd4e9a90503283aaf1071b7522386f8fdbb60710b",
+  "notes": "Faster first minute on mobile data: billboard videos now start once you're playing.",
   "format": 2,
   "files": [
     {
@@ -99,9 +99,9 @@
     },
     {
       "file_name": "assets/district-kits-ota.js",
-      "file_hash": "6e8abc68666d8fcada07de13b4b1a1392351546a8ed1ff36cc3f8f932d51baf2",
-      "size": 147019,
-      "download_url": "https://7kilogame.com/ota/files/6e8abc68666d8fcada07de13b4b1a1392351546a8ed1ff36cc3f8f932d51baf2"
+      "file_hash": "cf0998d81a7fd9585349ce42460c1af26c675043e8a45438103520f1b844e549",
+      "size": 147040,
+      "download_url": "https://7kilogame.com/ota/files/cf0998d81a7fd9585349ce42460c1af26c675043e8a45438103520f1b844e549"
     },
     {
       "file_name": "assets/effects-ota.js",
@@ -141,9 +141,9 @@
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "dd8c4e83fd3103852314a317adf8427982c380345ba32a577ad68eed5cbaa463",
+      "file_hash": "e26220b864ee120879910031a9ef5eec86870d50fcbd00ce877d5ac9c3dada26",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/dd8c4e83fd3103852314a317adf8427982c380345ba32a577ad68eed5cbaa463"
+      "download_url": "https://7kilogame.com/ota/files/e26220b864ee120879910031a9ef5eec86870d50fcbd00ce877d5ac9c3dada26"
     },
     {
       "file_name": "assets/index-ota.js",
@@ -189,9 +189,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "e02ab6e74998d2634ab4641e07be9cbb310484d8deee21977c570faa85fdb378",
-      "size": 352661,
-      "download_url": "https://7kilogame.com/ota/files/e02ab6e74998d2634ab4641e07be9cbb310484d8deee21977c570faa85fdb378"
+      "file_hash": "d8e7f7804d3c0e6540f5a498605e608f27a14fa2aa23d57c66bb1b8eb97202f8",
+      "size": 352704,
+      "download_url": "https://7kilogame.com/ota/files/d8e7f7804d3c0e6540f5a498605e608f27a14fa2aa23d57c66bb1b8eb97202f8"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -206,10 +206,10 @@
       "download_url": "https://7kilogame.com/ota/files/e5290a604316bf02ea025744f9bffdd80729afbc42879a8008c28f63795c8a7b"
     },
     {
-      "file_name": "assets/minimap-city-DvWx7_WQ.png",
-      "file_hash": "03c1413fc34b98f01f8286e2c5543e860b0dc4d0a8b4dfc5ddb932b94b175c1d",
-      "size": 186663,
-      "download_url": "https://7kilogame.com/ota/files/03c1413fc34b98f01f8286e2c5543e860b0dc4d0a8b4dfc5ddb932b94b175c1d"
+      "file_name": "assets/minimap-city-C4_CMoQh.png",
+      "file_hash": "a01cef80533267de642f0cb0b170d50021761972e0e9f450390f17cdd319b0eb",
+      "size": 186650,
+      "download_url": "https://7kilogame.com/ota/files/a01cef80533267de642f0cb0b170d50021761972e0e9f450390f17cdd319b0eb"
     },
     {
       "file_name": "assets/missions-ota.js",
@@ -333,9 +333,9 @@
     },
     {
       "file_name": "assets/vehicles-ota.js",
-      "file_hash": "4942e0fbb8ec12fe4f49c172b60b1856e6ea5a5c225928d15c879d9e389a8fca",
-      "size": 198414,
-      "download_url": "https://7kilogame.com/ota/files/4942e0fbb8ec12fe4f49c172b60b1856e6ea5a5c225928d15c879d9e389a8fca"
+      "file_hash": "520e32b2ce0ba279a5d37155b443a85b433e481eb9930894f40b37a94dc53d98",
+      "size": 198920,
+      "download_url": "https://7kilogame.com/ota/files/520e32b2ce0ba279a5d37155b443a85b433e481eb9930894f40b37a94dc53d98"
     },
     {
       "file_name": "assets/vendor-firebase-ota.js",
