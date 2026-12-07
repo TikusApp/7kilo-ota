@@ -1,10 +1,10 @@
 {
-  "build": 116,
-  "version": "1.30.23",
+  "build": 117,
+  "version": "1.30.24",
   "mandatory": false,
-  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v116/7kilo-bundle-116.zip",
-  "checksum": "3519fca2a233637bbcfd1efdd4e9a90503283aaf1071b7522386f8fdbb60710b",
-  "notes": "Faster first minute on mobile data: billboard videos now start once you're playing.",
+  "url": "https://github.com/TikusApp/7kilo-ota/releases/download/ota-v117/7kilo-bundle-117.zip",
+  "checksum": "d3f964d8b90f34db2f91c4cae4b7f81da8c0e74dfee87df679c55251fe1d7ea6",
+  "notes": "Stability and reliability improvements.",
   "format": 2,
   "files": [
     {
@@ -141,15 +141,15 @@
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "e26220b864ee120879910031a9ef5eec86870d50fcbd00ce877d5ac9c3dada26",
+      "file_hash": "9be54343f640800e4c4f7c50ba553da8323d2dbb25b3001a3934bcaf5ba61f4d",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/e26220b864ee120879910031a9ef5eec86870d50fcbd00ce877d5ac9c3dada26"
+      "download_url": "https://7kilogame.com/ota/files/9be54343f640800e4c4f7c50ba553da8323d2dbb25b3001a3934bcaf5ba61f4d"
     },
     {
       "file_name": "assets/index-ota.js",
-      "file_hash": "d6e69a2bac782ef1d0579295631d5b9f70a1de15672f5a9b251c432bf8a86d33",
-      "size": 244511,
-      "download_url": "https://7kilogame.com/ota/files/d6e69a2bac782ef1d0579295631d5b9f70a1de15672f5a9b251c432bf8a86d33"
+      "file_hash": "2cc1d6cbf15c57edf8d1675a58b90eb5e12afe8a7e2979f30bb4f4b808f0bafe",
+      "size": 246562,
+      "download_url": "https://7kilogame.com/ota/files/2cc1d6cbf15c57edf8d1675a58b90eb5e12afe8a7e2979f30bb4f4b808f0bafe"
     },
     {
       "file_name": "assets/interiors-ota.js",
@@ -189,9 +189,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "d8e7f7804d3c0e6540f5a498605e608f27a14fa2aa23d57c66bb1b8eb97202f8",
-      "size": 352704,
-      "download_url": "https://7kilogame.com/ota/files/d8e7f7804d3c0e6540f5a498605e608f27a14fa2aa23d57c66bb1b8eb97202f8"
+      "file_hash": "cd1cf4fb4ce5e300ad5af05facf7449612b27261393ec020fc81537196d65300",
+      "size": 352926,
+      "download_url": "https://7kilogame.com/ota/files/cd1cf4fb4ce5e300ad5af05facf7449612b27261393ec020fc81537196d65300"
     },
     {
       "file_name": "assets/market-ota.js",
