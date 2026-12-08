@@ -1,8 +1,8 @@
 {
-  "build": 124,
-  "version": "1.30.31",
+  "build": 125,
+  "version": "1.30.32",
   "mandatory": false,
-  "notes": "The game now starts on more phones: if a graphics feature isn't supported, it starts with simpler effects instead of stopping.",
+  "notes": "After the first mission, reminders to meet Dawit now arrive on time, and you can start the job from more directions. The reminder that your car is waiting no longer repeats endlessly.",
   "format": 2,
   "files": [
     {
@@ -55,9 +55,9 @@
     },
     {
       "file_name": "assets/cinema-ota.js",
-      "file_hash": "424beacf99c454c685711f37ce3a31d2ddab17e8edcecd6f9824f06016fddb99",
-      "size": 359468,
-      "download_url": "https://7kilogame.com/ota/files/424beacf99c454c685711f37ce3a31d2ddab17e8edcecd6f9824f06016fddb99"
+      "file_hash": "ec442a90feb38ce226f2e703e39c2172aee9d6b54651d0160f5fdc49332586e6",
+      "size": 359445,
+      "download_url": "https://7kilogame.com/ota/files/ec442a90feb38ce226f2e703e39c2172aee9d6b54651d0160f5fdc49332586e6"
     },
     {
       "file_name": "assets/city-ota.js",
@@ -139,9 +139,9 @@
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "bb23382154af87b7e7076a7320b833268b0c55dcf6132e68bf0a3ea1f9c556fb",
+      "file_hash": "cf01a226d8edff46f5166078587c3c1393c971a107a8e6ecd6fd2fdcd9729a1b",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/bb23382154af87b7e7076a7320b833268b0c55dcf6132e68bf0a3ea1f9c556fb"
+      "download_url": "https://7kilogame.com/ota/files/cf01a226d8edff46f5166078587c3c1393c971a107a8e6ecd6fd2fdcd9729a1b"
     },
     {
       "file_name": "assets/index-ota.js",
@@ -187,9 +187,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "2842612a7960c79402060a91c0196296d2bd5bb559dcda37b55760e63d669b0f",
-      "size": 356314,
-      "download_url": "https://7kilogame.com/ota/files/2842612a7960c79402060a91c0196296d2bd5bb559dcda37b55760e63d669b0f"
+      "file_hash": "c0f51fdae838d49c247fc366b73de3099ac9deb89d6bbde691fd1f2ec6d03b74",
+      "size": 356503,
+      "download_url": "https://7kilogame.com/ota/files/c0f51fdae838d49c247fc366b73de3099ac9deb89d6bbde691fd1f2ec6d03b74"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -204,16 +204,16 @@
       "download_url": "https://7kilogame.com/ota/files/e5290a604316bf02ea025744f9bffdd80729afbc42879a8008c28f63795c8a7b"
     },
     {
-      "file_name": "assets/minimap-city-DPBJW8RS.png",
-      "file_hash": "38d104fee56b56ec1882e04050215c333a1fe505a0a99539a19a293fbec1b679",
-      "size": 186831,
-      "download_url": "https://7kilogame.com/ota/files/38d104fee56b56ec1882e04050215c333a1fe505a0a99539a19a293fbec1b679"
+      "file_name": "assets/minimap-city-Ch7CoE1L.png",
+      "file_hash": "8fdb1c627339546ee28d0345ad4f4b7c643e5f882d489a37eb05300d205f6a58",
+      "size": 186540,
+      "download_url": "https://7kilogame.com/ota/files/8fdb1c627339546ee28d0345ad4f4b7c643e5f882d489a37eb05300d205f6a58"
     },
     {
       "file_name": "assets/missions-ota.js",
-      "file_hash": "e8106043d4a68e72b0c09d3122cd7f16a0102e8baa3e3fd698d60abb6e42d957",
-      "size": 83927,
-      "download_url": "https://7kilogame.com/ota/files/e8106043d4a68e72b0c09d3122cd7f16a0102e8baa3e3fd698d60abb6e42d957"
+      "file_hash": "d4a021f9d0d602501f150e509d8b29f805764e613f063d472a68f8a920ab2345",
+      "size": 84117,
+      "download_url": "https://7kilogame.com/ota/files/d4a021f9d0d602501f150e509d8b29f805764e613f063d472a68f8a920ab2345"
     },
     {
       "file_name": "assets/mp-ota.js",
@@ -295,9 +295,9 @@
     },
     {
       "file_name": "assets/strings-am-ota.js",
-      "file_hash": "dd2b61965e2d2f3446cf8c68ca2a4750b4e398aa90db822f7a25fa8a26b9a9fa",
+      "file_hash": "6a4fa9200011f9e0a23061ddb113f1075254e5ea1d39bfa43c239a78cc623759",
       "size": 139534,
-      "download_url": "https://7kilogame.com/ota/files/dd2b61965e2d2f3446cf8c68ca2a4750b4e398aa90db822f7a25fa8a26b9a9fa"
+      "download_url": "https://7kilogame.com/ota/files/6a4fa9200011f9e0a23061ddb113f1075254e5ea1d39bfa43c239a78cc623759"
     },
     {
       "file_name": "assets/strings-en-ota.js",
