@@ -1,6 +1,6 @@
 {
-  "build": 134,
-  "version": "1.30.41",
+  "build": 135,
+  "version": "1.30.42",
   "mandatory": false,
   "notes": "Internal iPhone update validation.",
   "format": 2,
@@ -157,9 +157,9 @@
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "84ba7aebacb57051579e27fe292206653cd36703c6cdccd0d1e9d86b6984cfa3",
+      "file_hash": "cd3ee1a4a47320baf6b8944cc66e359d042c1f312f370fc8b5903735f0b5ff19",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/84ba7aebacb57051579e27fe292206653cd36703c6cdccd0d1e9d86b6984cfa3"
+      "download_url": "https://7kilogame.com/ota/files/cd3ee1a4a47320baf6b8944cc66e359d042c1f312f370fc8b5903735f0b5ff19"
     },
     {
       "file_name": "assets/index-ota.js",
@@ -205,9 +205,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "046a7d44476b89661679a3d4d339712922765efa907e332ec3d3dbdad861f52d",
-      "size": 379155,
-      "download_url": "https://7kilogame.com/ota/files/046a7d44476b89661679a3d4d339712922765efa907e332ec3d3dbdad861f52d"
+      "file_hash": "a2fb659978bc2f6ad58f6a20be7ecd72dfeed334e17654cc8925711fe3bea554",
+      "size": 379207,
+      "download_url": "https://7kilogame.com/ota/files/a2fb659978bc2f6ad58f6a20be7ecd72dfeed334e17654cc8925711fe3bea554"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -222,10 +222,10 @@
       "download_url": "https://7kilogame.com/ota/files/7cc4dcce72873a0d1941bba9f8cd37b21eb2f09cf75974413a0c3febe2b5bac5"
     },
     {
-      "file_name": "assets/minimap-city-msJEqUWJ.png",
-      "file_hash": "b33296c032007bff957b970a31ef2ff08b51bdab7604f0bc6214e4fd443bf281",
-      "size": 189404,
-      "download_url": "https://7kilogame.com/ota/files/b33296c032007bff957b970a31ef2ff08b51bdab7604f0bc6214e4fd443bf281"
+      "file_name": "assets/minimap-city-OE9AG3cp.png",
+      "file_hash": "8945aa73f384873be19804fe969c5f403612bcd2ccb22238f4352a65cb0b26ac",
+      "size": 189453,
+      "download_url": "https://7kilogame.com/ota/files/8945aa73f384873be19804fe969c5f403612bcd2ccb22238f4352a65cb0b26ac"
     },
     {
       "file_name": "assets/missions-ota.js",
