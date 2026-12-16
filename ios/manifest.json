@@ -1,8 +1,8 @@
 {
-  "build": 149,
-  "version": "1.30.56",
+  "build": 150,
+  "version": "1.30.57",
   "mandatory": false,
-  "notes": "Take jobs by phone after Mission 5. In Mission 3, follow yellow after Marta boards, then green once you lose the car behind you. Follow the Abay saves your ticket and fare together.",
+  "notes": "Find flights at Bole Airport on the map. In solo play, open Places and choose Fly to Bahir Dar for the blue booth or Fly to Afar for the green one. You can plan the route during a mission. Finish your job before boarding.",
   "format": 2,
   "files": [
     {
@@ -97,9 +97,9 @@
     },
     {
       "file_name": "assets/city-ota.js",
-      "file_hash": "9ceb74f8fa52d9c1646bcc3e6970d8c7e844d68a2a9ac3433c6b5eb4e6eff7c9",
-      "size": 506771,
-      "download_url": "https://7kilogame.com/ota/files/9ceb74f8fa52d9c1646bcc3e6970d8c7e844d68a2a9ac3433c6b5eb4e6eff7c9"
+      "file_hash": "4c9a79dbcc1e9944e50105ff70de27874f7de8fa30301d6d2a7242578b272c29",
+      "size": 507858,
+      "download_url": "https://7kilogame.com/ota/files/4c9a79dbcc1e9944e50105ff70de27874f7de8fa30301d6d2a7242578b272c29"
     },
     {
       "file_name": "assets/club-ota.js",
@@ -199,21 +199,21 @@
     },
     {
       "file_name": "assets/hud-ota.js",
-      "file_hash": "c8c1b6760f47ac7af10b6e377db2e7dc4f3b5300d009794948f68a4f392028f6",
-      "size": 246450,
-      "download_url": "https://7kilogame.com/ota/files/c8c1b6760f47ac7af10b6e377db2e7dc4f3b5300d009794948f68a4f392028f6"
+      "file_hash": "5fd1cc2394d3ae3243106c61f57974a5c41d9f06d21eb28eb517b9677a5e7383",
+      "size": 247553,
+      "download_url": "https://7kilogame.com/ota/files/5fd1cc2394d3ae3243106c61f57974a5c41d9f06d21eb28eb517b9677a5e7383"
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "208c8883019ccce19fd7789eee150e2c8ae91c3a726e8d285e26117f0beff158",
+      "file_hash": "e6c414f2fd50457ce407dced06d01f401ce4a01fc1853f63defc27a984156268",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/208c8883019ccce19fd7789eee150e2c8ae91c3a726e8d285e26117f0beff158"
+      "download_url": "https://7kilogame.com/ota/files/e6c414f2fd50457ce407dced06d01f401ce4a01fc1853f63defc27a984156268"
     },
     {
       "file_name": "assets/index-ota.js",
-      "file_hash": "5d50e24d44c5c309dfea9a519d6173ec969872c1b9c0c5524573b494c8571af8",
-      "size": 274852,
-      "download_url": "https://7kilogame.com/ota/files/5d50e24d44c5c309dfea9a519d6173ec969872c1b9c0c5524573b494c8571af8"
+      "file_hash": "16dcf7318380ff333378cb822fd7f0a34eb8f4602adeb5c2afbae6bcf58ee9bb",
+      "size": 275779,
+      "download_url": "https://7kilogame.com/ota/files/16dcf7318380ff333378cb822fd7f0a34eb8f4602adeb5c2afbae6bcf58ee9bb"
     },
     {
       "file_name": "assets/interiors-ota.js",
@@ -259,9 +259,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "4b53cff97883f52726a28f041737635b8ca0c1da4c034aabe3074406750715e9",
-      "size": 574248,
-      "download_url": "https://7kilogame.com/ota/files/4b53cff97883f52726a28f041737635b8ca0c1da4c034aabe3074406750715e9"
+      "file_hash": "db1fa30fb6e1196ddfc09a8f33d008d74432f6edfa87d9a7993558c6781971e8",
+      "size": 574378,
+      "download_url": "https://7kilogame.com/ota/files/db1fa30fb6e1196ddfc09a8f33d008d74432f6edfa87d9a7993558c6781971e8"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -276,10 +276,10 @@
       "download_url": "https://7kilogame.com/ota/files/7cc4dcce72873a0d1941bba9f8cd37b21eb2f09cf75974413a0c3febe2b5bac5"
     },
     {
-      "file_name": "assets/minimap-city-DV0Hrcbp.png",
-      "file_hash": "a85e4a8b696a16eb12bc6d6328e1814f3026aa9c44bf05966e305d4ad854f8ed",
-      "size": 188963,
-      "download_url": "https://7kilogame.com/ota/files/a85e4a8b696a16eb12bc6d6328e1814f3026aa9c44bf05966e305d4ad854f8ed"
+      "file_name": "assets/minimap-city-BW4YC4gk.png",
+      "file_hash": "5f66dc8dd0508477713f914b59cb5c92e7ca2cda0867dcb83db41ec18ad28deb",
+      "size": 188966,
+      "download_url": "https://7kilogame.com/ota/files/5f66dc8dd0508477713f914b59cb5c92e7ca2cda0867dcb83db41ec18ad28deb"
     },
     {
       "file_name": "assets/missions-ota.js",
@@ -409,15 +409,15 @@
     },
     {
       "file_name": "assets/strings-am-ota.js",
-      "file_hash": "1b64c25f879bc0dedd06b21f1164aec0e40260c784f2f1b8c5599e3b528c19cf",
-      "size": 229869,
-      "download_url": "https://7kilogame.com/ota/files/1b64c25f879bc0dedd06b21f1164aec0e40260c784f2f1b8c5599e3b528c19cf"
+      "file_hash": "4ef666f349dc26d05b3c30d646d630a005b348460071911cd5c12f88c8d1d54b",
+      "size": 230331,
+      "download_url": "https://7kilogame.com/ota/files/4ef666f349dc26d05b3c30d646d630a005b348460071911cd5c12f88c8d1d54b"
     },
     {
       "file_name": "assets/strings-en-ota.js",
-      "file_hash": "406b21a18ad4b78753b345e974b9a9a87f2d37b3013738ba48d87ceb7f236d79",
-      "size": 157979,
-      "download_url": "https://7kilogame.com/ota/files/406b21a18ad4b78753b345e974b9a9a87f2d37b3013738ba48d87ceb7f236d79"
+      "file_hash": "ea33f4cf17c2f87022708a88cc71979de8720620add87c4cd3a635945f2263e1",
+      "size": 158276,
+      "download_url": "https://7kilogame.com/ota/files/ea33f4cf17c2f87022708a88cc71979de8720620add87c4cd3a635945f2263e1"
     },
     {
       "file_name": "assets/tables-ota.js",
@@ -439,9 +439,9 @@
     },
     {
       "file_name": "assets/ui-ota.js",
-      "file_hash": "28dd40f80ccce28fd32953cd2d5141af1aca7998a0ffcaeb4c6088b1925d9e13",
-      "size": 206807,
-      "download_url": "https://7kilogame.com/ota/files/28dd40f80ccce28fd32953cd2d5141af1aca7998a0ffcaeb4c6088b1925d9e13"
+      "file_hash": "2570800da60ecaf6ca8f2eb72a8e6703465fb08da658d904d2ae7599650964aa",
+      "size": 206931,
+      "download_url": "https://7kilogame.com/ota/files/2570800da60ecaf6ca8f2eb72a8e6703465fb08da658d904d2ae7599650964aa"
     },
     {
       "file_name": "assets/vehicles-ota.js",
