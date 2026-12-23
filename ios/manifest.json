@@ -1,8 +1,8 @@
 {
-  "build": 162,
-  "version": "1.30.69",
+  "build": 163,
+  "version": "1.30.70",
   "mandatory": false,
-  "notes": "Walk through Bole Airport, fly to Bahir Dar and follow the wedding cars through Piassa. Try the motorboat radio and get more time on timed missions.",
+  "notes": "Watch for passing cars and follow the wedding convoy through Piassa.",
   "format": 2,
   "files": [
     {
@@ -235,9 +235,9 @@
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "221089faa3d331e4ed1c56babfc2eae45a442ce7bf674a61aca9ce138aab552b",
+      "file_hash": "70129f162434964e001bdb07f00ea881539920cb664e3412e566eec740d414ac",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/221089faa3d331e4ed1c56babfc2eae45a442ce7bf674a61aca9ce138aab552b"
+      "download_url": "https://7kilogame.com/ota/files/70129f162434964e001bdb07f00ea881539920cb664e3412e566eec740d414ac"
     },
     {
       "file_name": "assets/index-ota.js",
@@ -295,9 +295,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "3ff7846193b59e0202ea919c3233c5bab1fd27d915071ba5a69a966b66e0a96c",
-      "size": 739113,
-      "download_url": "https://7kilogame.com/ota/files/3ff7846193b59e0202ea919c3233c5bab1fd27d915071ba5a69a966b66e0a96c"
+      "file_hash": "08441a406f9d0c6852f6ba2a23d022be15dac42807f79aec098f0a8805da390b",
+      "size": 741224,
+      "download_url": "https://7kilogame.com/ota/files/08441a406f9d0c6852f6ba2a23d022be15dac42807f79aec098f0a8805da390b"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -312,10 +312,10 @@
       "download_url": "https://7kilogame.com/ota/files/7cc4dcce72873a0d1941bba9f8cd37b21eb2f09cf75974413a0c3febe2b5bac5"
     },
     {
-      "file_name": "assets/minimap-city-Ba4akhy3.png",
-      "file_hash": "032471bcf9441d844378f7403ecd54c5828c79015b216249eaca93b8651be03e",
-      "size": 170924,
-      "download_url": "https://7kilogame.com/ota/files/032471bcf9441d844378f7403ecd54c5828c79015b216249eaca93b8651be03e"
+      "file_name": "assets/minimap-city-ByTIkBmR.png",
+      "file_hash": "9f2dce077867d7ecc7be6ce4bb4f7a8d1e52b8296be68a4d4dae94a39f6811bf",
+      "size": 174058,
+      "download_url": "https://7kilogame.com/ota/files/9f2dce077867d7ecc7be6ce4bb4f7a8d1e52b8296be68a4d4dae94a39f6811bf"
     },
     {
       "file_name": "assets/missions-ota.js",
@@ -493,9 +493,9 @@
     },
     {
       "file_name": "assets/vehicles-ota.js",
-      "file_hash": "f6b9b170c4f034c536e604bab1f4734a130e52333ac7c52189559cf4c814711a",
-      "size": 419929,
-      "download_url": "https://7kilogame.com/ota/files/f6b9b170c4f034c536e604bab1f4734a130e52333ac7c52189559cf4c814711a"
+      "file_hash": "fcc9e15c0f1b577f4a836e1d37633b1c49de90cd8655fdd19f735a240cdd765a",
+      "size": 420151,
+      "download_url": "https://7kilogame.com/ota/files/fcc9e15c0f1b577f4a836e1d37633b1c49de90cd8655fdd19f735a240cdd765a"
     },
     {
       "file_name": "assets/vendor-firebase-ota.js",
