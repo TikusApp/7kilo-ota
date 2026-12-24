@@ -1,8 +1,8 @@
 {
-  "build": 163,
-  "version": "1.30.70",
+  "build": 165,
+  "version": "1.30.72",
   "mandatory": false,
-  "notes": "Watch for passing cars and follow the wedding convoy through Piassa.",
+  "notes": "Follow road arrows through the wedding convoy, escape two chasing cars and stop their crew on foot or behind the wheel. Includes wedding music.",
   "format": 2,
   "files": [
     {
@@ -43,9 +43,9 @@
     },
     {
       "file_name": "assets/audio-ota.js",
-      "file_hash": "252ac948cb1793c1a6af76f62698519ff8408e3a1ec390092f921774a6b790a2",
-      "size": 136013,
-      "download_url": "https://7kilogame.com/ota/files/252ac948cb1793c1a6af76f62698519ff8408e3a1ec390092f921774a6b790a2"
+      "file_hash": "629819fbe0ceac794f6e681f77362ffbc877dd2227714494787c08ad3fb0dd25",
+      "size": 136182,
+      "download_url": "https://7kilogame.com/ota/files/629819fbe0ceac794f6e681f77362ffbc877dd2227714494787c08ad3fb0dd25"
     },
     {
       "file_name": "assets/auth-ota.js",
@@ -103,9 +103,9 @@
     },
     {
       "file_name": "assets/characters-ota.js",
-      "file_hash": "ad639f2fa180a478e154b1db554398afbf2d299a15b5d444c8850ca76fd53d6b",
-      "size": 296344,
-      "download_url": "https://7kilogame.com/ota/files/ad639f2fa180a478e154b1db554398afbf2d299a15b5d444c8850ca76fd53d6b"
+      "file_hash": "2a8eeb4a95c089437f6979bd4c0e8868a698529450c0fdc6fabf34d50c4f939a",
+      "size": 297240,
+      "download_url": "https://7kilogame.com/ota/files/2a8eeb4a95c089437f6979bd4c0e8868a698529450c0fdc6fabf34d50c4f939a"
     },
     {
       "file_name": "assets/cinema-ota.js",
@@ -229,15 +229,15 @@
     },
     {
       "file_name": "assets/hud-ota.js",
-      "file_hash": "50bddfa400686141ce4e3dd6a9c9917c033a660c53183c1e9498b88d5738b874",
-      "size": 270367,
-      "download_url": "https://7kilogame.com/ota/files/50bddfa400686141ce4e3dd6a9c9917c033a660c53183c1e9498b88d5738b874"
+      "file_hash": "6dc8aeb29dddf8cafebdab3f03726487867ed30df525e4109521b021181946be",
+      "size": 270461,
+      "download_url": "https://7kilogame.com/ota/files/6dc8aeb29dddf8cafebdab3f03726487867ed30df525e4109521b021181946be"
     },
     {
       "file_name": "assets/identity-ota.js",
-      "file_hash": "70129f162434964e001bdb07f00ea881539920cb664e3412e566eec740d414ac",
+      "file_hash": "d6da3b72fb8480d301c57f43a5f52a6c5bd2d35a71bdf214fe70e93a213b5a83",
       "size": 163,
-      "download_url": "https://7kilogame.com/ota/files/70129f162434964e001bdb07f00ea881539920cb664e3412e566eec740d414ac"
+      "download_url": "https://7kilogame.com/ota/files/d6da3b72fb8480d301c57f43a5f52a6c5bd2d35a71bdf214fe70e93a213b5a83"
     },
     {
       "file_name": "assets/index-ota.js",
@@ -295,9 +295,9 @@
     },
     {
       "file_name": "assets/main-ota.js",
-      "file_hash": "08441a406f9d0c6852f6ba2a23d022be15dac42807f79aec098f0a8805da390b",
-      "size": 741224,
-      "download_url": "https://7kilogame.com/ota/files/08441a406f9d0c6852f6ba2a23d022be15dac42807f79aec098f0a8805da390b"
+      "file_hash": "32d123f92cb932f35c532593c1f2aff111370940caf1db40c15a372dd6496865",
+      "size": 766973,
+      "download_url": "https://7kilogame.com/ota/files/32d123f92cb932f35c532593c1f2aff111370940caf1db40c15a372dd6496865"
     },
     {
       "file_name": "assets/market-ota.js",
@@ -312,10 +312,10 @@
       "download_url": "https://7kilogame.com/ota/files/7cc4dcce72873a0d1941bba9f8cd37b21eb2f09cf75974413a0c3febe2b5bac5"
     },
     {
-      "file_name": "assets/minimap-city-ByTIkBmR.png",
-      "file_hash": "9f2dce077867d7ecc7be6ce4bb4f7a8d1e52b8296be68a4d4dae94a39f6811bf",
-      "size": 174058,
-      "download_url": "https://7kilogame.com/ota/files/9f2dce077867d7ecc7be6ce4bb4f7a8d1e52b8296be68a4d4dae94a39f6811bf"
+      "file_name": "assets/minimap-city-DjFSmMSL.png",
+      "file_hash": "46d86dbc0147abc02333fdbf706481ef34cd5e1ff504fa8c5fdd02a6eb692112",
+      "size": 174079,
+      "download_url": "https://7kilogame.com/ota/files/46d86dbc0147abc02333fdbf706481ef34cd5e1ff504fa8c5fdd02a6eb692112"
     },
     {
       "file_name": "assets/missions-ota.js",
@@ -337,9 +337,9 @@
     },
     {
       "file_name": "assets/multiplayer-ota.js",
-      "file_hash": "851aec4fce28ca2970496d83ede44ecbb0a57da8ad7c41e72562914cf37bedf3",
-      "size": 195401,
-      "download_url": "https://7kilogame.com/ota/files/851aec4fce28ca2970496d83ede44ecbb0a57da8ad7c41e72562914cf37bedf3"
+      "file_hash": "ee889b1b74b6adbc03975b2b0b098014ddf5822b9ba1912364ca19ed9ecbce9a",
+      "size": 195616,
+      "download_url": "https://7kilogame.com/ota/files/ee889b1b74b6adbc03975b2b0b098014ddf5822b9ba1912364ca19ed9ecbce9a"
     },
     {
       "file_name": "assets/om-ota.js",
@@ -451,15 +451,15 @@
     },
     {
       "file_name": "assets/strings-am-ota.js",
-      "file_hash": "a260268e95028d40edf10536aa2a20f75c792b43e989e20cdee9292fa685453d",
-      "size": 266423,
-      "download_url": "https://7kilogame.com/ota/files/a260268e95028d40edf10536aa2a20f75c792b43e989e20cdee9292fa685453d"
+      "file_hash": "d29e40bc8a19d1affafee646728373e01832fa52b9fb4e68aa2fac8781b5df58",
+      "size": 266856,
+      "download_url": "https://7kilogame.com/ota/files/d29e40bc8a19d1affafee646728373e01832fa52b9fb4e68aa2fac8781b5df58"
     },
     {
       "file_name": "assets/strings-en-ota.js",
-      "file_hash": "300911f395809e65d05c0a0429d576a8a49c5137a6598db0708c0a74272f15d3",
-      "size": 183932,
-      "download_url": "https://7kilogame.com/ota/files/300911f395809e65d05c0a0429d576a8a49c5137a6598db0708c0a74272f15d3"
+      "file_hash": "9854e24166539b6f4589d0fbb491c834786760b760cc09a7d51eef52ecd133af",
+      "size": 184185,
+      "download_url": "https://7kilogame.com/ota/files/9854e24166539b6f4589d0fbb491c834786760b760cc09a7d51eef52ecd133af"
     },
     {
       "file_name": "assets/tables-ota.js",
@@ -481,9 +481,9 @@
     },
     {
       "file_name": "assets/traffic-ota.js",
-      "file_hash": "2d769aeb9ebe60a8da27b3795bb4525e9d9510efc3790555391815432fa67b42",
-      "size": 88611,
-      "download_url": "https://7kilogame.com/ota/files/2d769aeb9ebe60a8da27b3795bb4525e9d9510efc3790555391815432fa67b42"
+      "file_hash": "9afb30c3239a99fbe149abddf5d83f102642711440ff4e47e88f62ebe2a488f5",
+      "size": 90738,
+      "download_url": "https://7kilogame.com/ota/files/9afb30c3239a99fbe149abddf5d83f102642711440ff4e47e88f62ebe2a488f5"
     },
     {
       "file_name": "assets/ui-ota.js",
@@ -493,9 +493,9 @@
     },
     {
       "file_name": "assets/vehicles-ota.js",
-      "file_hash": "fcc9e15c0f1b577f4a836e1d37633b1c49de90cd8655fdd19f735a240cdd765a",
-      "size": 420151,
-      "download_url": "https://7kilogame.com/ota/files/fcc9e15c0f1b577f4a836e1d37633b1c49de90cd8655fdd19f735a240cdd765a"
+      "file_hash": "37c963f1f23a98547819f132a32c96e487cd79fb5d654ac79d92c2d2c2663200",
+      "size": 420681,
+      "download_url": "https://7kilogame.com/ota/files/37c963f1f23a98547819f132a32c96e487cd79fb5d654ac79d92c2d2c2663200"
     },
     {
       "file_name": "assets/vendor-firebase-ota.js",
@@ -742,6 +742,12 @@
       "file_hash": "865abab62dd782912a44604be561648e11a76f0ef02ad36a279a619adc2b7abb",
       "size": 1440843,
       "download_url": "https://7kilogame.com/ota/files/865abab62dd782912a44604be561648e11a76f0ef02ad36a279a619adc2b7abb"
+    },
+    {
+      "file_name": "audio/missions/m5_asheweyna_loop.m4a",
+      "file_hash": "11c376a9017afb1afea90ade9fb838cb12b251d7eae376f1f2762db43e391e42",
+      "size": 1268088,
+      "download_url": "https://7kilogame.com/ota/files/11c376a9017afb1afea90ade9fb838cb12b251d7eae376f1f2762db43e391e42"
     },
     {
       "file_name": "audio/plane_flyover.mp3",
